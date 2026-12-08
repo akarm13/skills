@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "akarm13-skills",
-  "description": "Agent skills for restrained UI craft (make-it-normal), plain writing and explanations (say-it-normal), and full-stack TanStack Start (tanstack-start).",
-  "version": "1.0.0",
+  "description": "Agent skills for restrained UI craft (make-it-normal), plain writing and explanations (say-it-normal), combined UI and copy audit-and-fix passes (is-it-normal), and full-stack TanStack Start (tanstack-start).",
+  "version": "1.1.0",
   "author": {
     "name": "Akar",
     "url": "https://github.com/akarm13"
@@ -14,6 +14,7 @@
     "agent-skills",
     "ui-design",
     "anti-slop",
+    "ui-audit",
     "technical-writing",
     "plain-english",
     "tanstack-start"
