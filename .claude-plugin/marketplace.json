@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "akarm13-skills",
+  "owner": {
+    "name": "Akar",
+    "url": "https://github.com/akarm13"
+  },
+  "metadata": {
+    "description": "Personal agent skills by Akar for plain technical writing, anti-slop UI craft, and TanStack Start.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "akarm13-skills",
+      "source": "./",
+      "displayName": "Akar Skills",
+      "description": "Agent skills for eliminating UI slop (no-ui-slop), plain technical explanations (explain-better), and full-stack TanStack Start (tanstack-start).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akar",
+        "url": "https://github.com/akarm13"
+      },
+      "homepage": "https://github.com/akarm13/skills",
+      "repository": "https://github.com/akarm13/skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "agent-skills",
+        "ui-design",
+        "anti-slop",
+        "technical-writing",
+        "plain-english",
+        "tanstack-start"
+      ]
+    }
+  ]
+}

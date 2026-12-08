@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "akarm13-skills",
+  "description": "Agent skills for eliminating UI slop (no-ui-slop), plain technical explanations (explain-better), and full-stack TanStack Start (tanstack-start).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Akar",
+    "url": "https://github.com/akarm13"
+  },
+  "homepage": "https://github.com/akarm13/skills",
+  "repository": "https://github.com/akarm13/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ui-design",
+    "anti-slop",
+    "technical-writing",
+    "plain-english",
+    "tanstack-start"
+  ]
+}
