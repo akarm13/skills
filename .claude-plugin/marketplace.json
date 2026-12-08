@@ -6,7 +6,7 @@
     "url": "https://github.com/akarm13"
   },
   "metadata": {
-    "description": "Personal agent skills by Akar for plain technical writing, anti-slop UI craft, and TanStack Start.",
+    "description": "Personal agent skills by Akar for restrained UI craft, plain technical writing, and TanStack Start.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -14,7 +14,7 @@
       "name": "akarm13-skills",
       "source": "./",
       "displayName": "Akar Skills",
-      "description": "Agent skills for eliminating UI slop (no-ui-slop), plain technical explanations (explain-better), and full-stack TanStack Start (tanstack-start).",
+      "description": "Agent skills for restrained UI craft (make-it-normal), plain writing and explanations (say-it-normal), and full-stack TanStack Start (tanstack-start).",
       "version": "1.0.0",
       "author": {
         "name": "Akar",
