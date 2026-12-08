@@ -1,7 +1,7 @@
 ---
 name: is-it-normal
 description: >-
-  Runs a thorough UI and copy sanity audit on a git diff, pull request, route,
+  Runs a thorough UI and copy audit on a git diff, pull request, route,
   or set of files, fixes clear AI slop, layout/token defects, and awkward copy
   directly, then re-verifies and reports what changed. Use when asked to audit
   and clean up a screen, component, branch, or pull request before shipping.
